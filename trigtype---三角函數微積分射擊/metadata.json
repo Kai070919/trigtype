@@ -1,0 +1,6 @@
+{
+  "name": "TrigType - 三角函數微積分射擊",
+  "description": "結合經典 ZType 太空射擊手感與三角函數微積分訓練的街機遊戲。擊墜包含導數、不定積分與連鎖律的敵機，防衛你的母艦！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
